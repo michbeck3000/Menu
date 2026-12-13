@@ -3,7 +3,7 @@ import React from 'react';
 const bistroUrls = {
   'Bio-City': 'https://geschmackswerk-leipzig.de/#wochenkarte',
   'Fraunhofer': 'https://www.cafeteria-leipzig.de/cafeteria-fraunhofer-izi/',
-  'Tafelwerk': 'https://www.tafelwerk-leipzig.de/weeklycard',
+  'Tafelwerk': 'https://www.tafelwerk-leipzig.de/',
   'Porta': 'https://porta.de/einrichtungshaeuser/leipzig',
   'Nationalbibliothek': 'https://www.dnb.de/DE/Benutzung/Leipzig/leipzig_node.html#doc57420bodyText11'
 };
