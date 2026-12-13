@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:05:44.738Z",
+  "updatedAt": "2026-12-13T21:14:59.546Z",
   "days": {
     "monday": [
       {
@@ -68,8 +68,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Der Menüplan für diese Woche folgt.",
-        "price": "",
+        "name": "Graupeneintopf mit Wurzelgemüse",
+        "price": "5,10 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Gemüsefrikadellen mit Kroketten und Rahmwirsing",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Hähnchen-Cevapcici mit Djuwec Reis und Balkangemüse",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Kalbsteakhüfte mit gebackenen Kartoffelscheiben dazu Salat",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -142,8 +163,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Der Menüplan für diese Woche folgt.",
-        "price": "",
+        "name": "Pilztopf mit Hähnchenfleisch",
+        "price": "5,10 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Burger mit Gemüsebratling aus Butternutkürbis, Reis und Kürbiskernen dazu Pommes frites",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Bohnenkartoffelpfanne mit Kasselerwürfel dazu Spiegelei und Sour Creme",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Entenkeule mit Grünkohl und Salzkartoffeln",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -216,8 +258,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Der Menüplan für diese Woche folgt.",
-        "price": "",
+        "name": "Rosenkohleintopf mit Quorn",
+        "price": "5,10 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Omelett mit Spinat und Hirtenkäse gefüllt dazu Petersilienkartoffeln und Kaisergemüse",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Currywurst mit hausgemachter Barbeque Sauce dazu Krautsalat und Pommes frites",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "meat"
+      },
+      {
+        "name": "Wildgulasch mit Knödelscheiben und Rosenkohl",
+        "price": "11,90 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -290,8 +353,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Der Menüplan für diese Woche folgt.",
-        "price": "",
+        "name": "Rote Linseneintopf mit Curry und Ingwer",
+        "price": "5,10 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Cannelloni mit Ricotta-Spinat-Füllung dazu Tomaten-Gemüse-Sauce und geriebener Mozzarella",
+        "price": "8,30 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Paniertes Seelachsfilet mit Tomaten-Kräuter-Auflage dazu Kartoffelpüree und Möhrengemüse",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "fish"
+      },
+      {
+        "name": "Rumpsteak mit Spargel und Gorgonzola überbacken dazu Kartoffeltaschen und Brokkoli",
+        "price": "12,40 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -357,8 +441,22 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Der Menüplan für diese Woche folgt.",
-        "price": "",
+        "name": "Süßkartoffel-Rote-Beete Suppe mit Tofu oder vegetarisch Fetakäse",
+        "price": "5,10 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegan"
+      },
+      {
+        "name": "Kartoffeltaschen mit Tomate und Mozzarella gefüllt dazu Zucchini-Brokkoli-Gemüse in Tomate",
+        "price": "8,60 €",
+        "description": "",
+        "bistro": "Tafelwerk",
+        "type": "vegetarian"
+      },
+      {
+        "name": "Spaghetti mit Rindfleisch-Bolognese mit geriebenem Hartkäse",
+        "price": "8,60 €",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -367,19 +465,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-13T18:05:49.579Z"
+      "updatedAt": "2026-12-13T21:15:38.301Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-13T14:30:26.093Z"
+      "updatedAt": "2026-12-13T21:15:38.301Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-13T18:05:49.606Z"
+      "updatedAt": "2026-12-13T21:15:38.301Z"
     },
     "Nationalbibliothek": {
       "updatedAt": "2026-12-13T14:30:26.093Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-13T14:30:26.093Z"
+      "updatedAt": "2026-12-13T21:15:38.323Z"
     }
   }
 }
