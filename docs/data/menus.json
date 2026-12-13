@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-13T14:30:26.093Z",
+  "updatedAt": "2026-12-13T18:05:44.738Z",
   "days": {
     "monday": [
       {
-        "name": "Teriyaki Chicken",
+        "name": "Hähnchen-Gemüsepfanne",
         "price": "9,20 €",
-        "description": "mit Wokgemüse und Basmatireis",
+        "description": "mit Ofenkartoffeln und Kräuterdip",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Käsespätzle",
-        "price": "8,60 €",
-        "description": "mit Feldgemüse und Röstzwiebeln",
+        "name": "Kichererbsenragout",
+        "price": "8,90 €",
+        "description": "mit Gemüse-Bulgur und Falafelbällchen",
         "bistro": "Bio-City",
-        "type": "vegetarian"
+        "type": "vegan"
       },
       {
         "name": "Gebackener Hirtenkäse mit Rissole Kartoffeln und Kräuterquark",
@@ -68,22 +68,8 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Gulaschsuppe mit Paprika und Kartoffeln",
-        "price": "5,10 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "– Falafel Edamame dazu pikanter Hummus und Gemüsebulgur",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Putenbraten mit PestosauceAllergene und Zusatzstoffe: dazu Paprika – Mais – Gemüse und Reis",
-        "price": "8,60 €",
+        "name": "Der Menüplan für diese Woche folgt.",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -91,16 +77,16 @@
     ],
     "tuesday": [
       {
-        "name": "Rinderroulade",
+        "name": "Pikantes Hähnchen-Kürbis-Curry",
         "price": "9,20 €",
-        "description": "mit Petersilienkartoffeln und Rotkraut",
+        "description": "mit Reis",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Gemüselasagne",
+        "name": "Winterliches Pilzragout",
         "price": "8,60 €",
-        "description": "mit Tomatenragout",
+        "description": "mit Maronen, Räuchertofu und Böhmischen Knödeln",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -156,36 +142,8 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Fischtopf mit TomateAllergene und Zusatzstoffe:",
-        "price": "5,10 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "fish"
-      },
-      {
-        "name": "Milchreis mit Apfelmus und Zimtzucker",
-        "price": "7,50 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Chili sin carne mit Reis",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Schweineschnitzel mit Rahmpilze dazu Pommes frites",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Wildgulasch mit Kartoffelgratin dazu Rosenkohl",
-        "price": "11,90 €",
+        "name": "Der Menüplan für diese Woche folgt.",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -193,16 +151,16 @@
     ],
     "wednesday": [
       {
-        "name": "Thailändisches Hähnchencurry",
+        "name": "Gebackener Burrito",
         "price": "9,20 €",
-        "description": "mit Gemüse an Wildreis",
+        "description": "mit Pulled Chicken, Kidneybohnen und Barbecue, dazu Salat von der Salatbar",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Nudel-Auflauf",
+        "name": "Warmer Hirtenkäse",
         "price": "8,60 €",
-        "description": "mit geräuchertem Tofu und Gemüse",
+        "description": "mit provenzalischem Gemüseragout und Gnocchi",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -258,46 +216,25 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Tomaten Gemüse Suppe mit NudelnAllergene und Zusatzstoffe:",
-        "price": "5,10 €",
+        "name": "Der Menüplan für diese Woche folgt.",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
-      },
-      {
-        "name": "– Paprika mit Couscousfülle dazu Spinat mit Dicken Bohnen",
-        "price": "8,30 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Arbeiterschnitzel Panierte Fleischkäsescheibe mit Spiegelei dazu Kartoffel-Gurkensalat",
-        "price": "8,30 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Thunfischfilet mit gebackenen Kartoffelscheiben dazu Salat",
-        "price": "12,40 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "fish"
       }
     ],
     "thursday": [
       {
-        "name": "Schlankwels",
+        "name": "Bulette",
         "price": "9,20 €",
-        "description": "an Fenchelrahm und Kräuterkartoffeln",
+        "description": "mit Kartoffelstampf und Rahmwirsing",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Spinat-Ricotta Knödel",
+        "name": "Pflanzliche Hackbällchen „Toskana“",
         "price": "8,60 €",
-        "description": "an Champignonrahm und Karottensalat",
+        "description": "mit Mozzarella und Pasta",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -353,29 +290,8 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Grüne Bohneneintopf mit Rindfleisch",
-        "price": "5,10 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "– Tortellini mit Gemüsefülle dazu Tomaten-Gemüse-Ragout ( geriebener Hartkäse )",
-        "price": "8,30 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "vegan"
-      },
-      {
-        "name": "Schweinefleischbulette mit brauner Sauce dazu Kartoffelpüree dazu Mischgemüse",
-        "price": "8,30 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Gebratene Entenkeule mit Rotkohl dazu Kartoffelklöße",
-        "price": "12,40 €",
+        "name": "Der Menüplan für diese Woche folgt.",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -383,16 +299,16 @@
     ],
     "friday": [
       {
-        "name": "Kross gebackener Krustenbraten",
+        "name": "Geflügelgulasch",
         "price": "9,20 €",
-        "description": "an Weinkraut, herzhaften Klößen und Kümmeljus",
+        "description": "mit Semmelknödeln und Rotkraut",
         "bistro": "Bio-City",
         "type": "meat"
       },
       {
-        "name": "Schupfnudeln-Gemüsepfanne",
+        "name": "Kartoffelauflauf",
         "price": "8,60 €",
-        "description": "mit Basilikumquark",
+        "description": "mit Rosenkohl und Ziegenkäse",
         "bistro": "Bio-City",
         "type": "vegetarian"
       },
@@ -441,33 +357,29 @@
         "isWeeklySpecial": true
       },
       {
-        "name": "Indische Spinat-Kichererbsensuppe",
-        "price": "5,10 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Gebackener Camembert dazu Blattspinat mit Kürbis und Laugengebäck",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Hähnchengeschnetzeltes Gyros Art mit Reisnudeln dazu Paprika-Zucchini-Gemüse",
-        "price": "8,60 €",
-        "description": "",
-        "bistro": "Tafelwerk",
-        "type": "meat"
-      },
-      {
-        "name": "Schweinefilet mit Gorgonzolasauce dazu Brokkoli und Kartoffelgratin",
-        "price": "11,90 €",
+        "name": "Der Menüplan für diese Woche folgt.",
+        "price": "",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
       }
     ]
+  },
+  "bistros": {
+    "Bio-City": {
+      "updatedAt": "2026-12-13T18:05:49.579Z"
+    },
+    "Fraunhofer": {
+      "updatedAt": "2026-12-13T14:30:26.093Z"
+    },
+    "Tafelwerk": {
+      "updatedAt": "2026-12-13T18:05:49.606Z"
+    },
+    "Nationalbibliothek": {
+      "updatedAt": "2026-12-13T14:30:26.093Z"
+    },
+    "Porta": {
+      "updatedAt": "2026-12-13T14:30:26.093Z"
+    }
   }
 }
