@@ -76,6 +76,13 @@ function formatPrice(value) {
     return String(value).trim();
 }
 
+function formatPortionPrices(small, large) {
+    const smallPrice = formatPrice(small);
+    const largePrice = formatPrice(large);
+    if (smallPrice && largePrice) return `${largePrice} (klein ${smallPrice})`;
+    return largePrice || smallPrice;
+}
+
 function cleanName(value) {
     return String(value || '')
         .replace(/\s*\[[^\]]*\]/g, '')
@@ -188,9 +195,9 @@ export async function scrapeTafelwerk({ now = new Date() } = {}) {
             let type = 'meat';
             if (tags.includes('vegan')) {
                 type = 'vegan';
-            } else if (tags.includes('vegetarisch')) {
+            } else if (tags.includes('vegetarisch') || tags.includes('vegetarian')) {
                 type = 'vegetarian';
-            } else if (/fisch|lachs|forelle|thunfisch|zander|garnelen|hering/i.test(name)) {
+            } else if (tags.includes('fisch') || /fisch|lachs|forelle|thunfisch|zander|garnelen|hering/i.test(name)) {
                 type = 'fish';
             }
 
@@ -198,7 +205,7 @@ export async function scrapeTafelwerk({ now = new Date() } = {}) {
                 order: isNote(position) ? 99 : positionOrder(position),
                 note: isNote(position),
                 name,
-                price: isNote(position) ? '' : formatPrice(cell(row, columns.small) || cell(row, columns.large)),
+                price: isNote(position) ? '' : formatPortionPrices(cell(row, columns.small), cell(row, columns.large)),
                 type
             });
         }
