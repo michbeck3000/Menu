@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:14:59.546Z",
+  "updatedAt": "2026-12-13T21:26:24.561Z",
   "days": {
     "monday": [
       {
@@ -69,7 +69,7 @@
       },
       {
         "name": "Graupeneintopf mit Wurzelgemüse",
-        "price": "5,10 €",
+        "price": "7,90 € (klein 5,10 €)",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
@@ -164,7 +164,7 @@
       },
       {
         "name": "Pilztopf mit Hähnchenfleisch",
-        "price": "5,10 €",
+        "price": "7,90 € (klein 5,10 €)",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "meat"
@@ -259,7 +259,7 @@
       },
       {
         "name": "Rosenkohleintopf mit Quorn",
-        "price": "5,10 €",
+        "price": "7,90 € (klein 5,10 €)",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
@@ -269,7 +269,7 @@
         "price": "8,30 €",
         "description": "",
         "bistro": "Tafelwerk",
-        "type": "meat"
+        "type": "vegetarian"
       },
       {
         "name": "Currywurst mit hausgemachter Barbeque Sauce dazu Krautsalat und Pommes frites",
@@ -354,7 +354,7 @@
       },
       {
         "name": "Rote Linseneintopf mit Curry und Ingwer",
-        "price": "5,10 €",
+        "price": "7,90 € (klein 5,10 €)",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
@@ -442,7 +442,7 @@
       },
       {
         "name": "Süßkartoffel-Rote-Beete Suppe mit Tofu oder vegetarisch Fetakäse",
-        "price": "5,10 €",
+        "price": "7,90 € (klein 5,10 €)",
         "description": "",
         "bistro": "Tafelwerk",
         "type": "vegan"
@@ -465,19 +465,19 @@
   },
   "bistros": {
     "Bio-City": {
-      "updatedAt": "2026-12-13T21:15:38.301Z"
+      "updatedAt": "2026-12-13T21:26:29.994Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-13T21:15:38.301Z"
+      "updatedAt": "2026-12-13T21:26:29.994Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-13T21:15:38.301Z"
+      "updatedAt": "2026-12-13T21:26:29.994Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-13T14:30:26.093Z"
+      "updatedAt": "2026-12-13T21:26:29.994Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-13T21:15:38.323Z"
+      "updatedAt": "2026-12-13T21:26:29.994Z"
     }
   }
 }
