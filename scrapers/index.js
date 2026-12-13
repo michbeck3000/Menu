@@ -34,14 +34,31 @@ async function runScrapers() {
         // Erster Lauf – kein Fallback verfügbar
     }
 
+    const previousBistroMeta = oldMenusData?.bistros || {};
+    const bistroMeta = {};
+
+    // Zeitpunkt, zu dem die Daten dieses Bistros zuletzt wirklich frisch waren.
+    // Ältere Dateien kennen noch keine Bistro-Zeitstempel, dann gilt updatedAt der Datei.
+    function previousUpdateTime(bistroName) {
+        const iso = previousBistroMeta[bistroName]?.updatedAt;
+        const time = iso ? new Date(iso).getTime() : (oldMenusData?.updatedAt ? new Date(oldMenusData.updatedAt).getTime() : NaN);
+        return Number.isNaN(time) ? null : time;
+    }
+
     function getBistroData(result, bistroName) {
+        const nowIso = new Date().toISOString();
+
         if (result?.status === 'fulfilled' && result.value) {
             const hasDishes = Object.values(result.value).some(d => d?.length > 0);
-            if (hasDishes) return result.value;
+            if (hasDishes) {
+                bistroMeta[bistroName] = { updatedAt: nowIso };
+                return result.value;
+            }
         }
 
-        if (oldMenusData?.updatedAt) {
-            const ageHours = (Date.now() - new Date(oldMenusData.updatedAt).getTime()) / 3_600_000;
+        const previousUpdate = previousUpdateTime(bistroName);
+        if (previousUpdate !== null) {
+            const ageHours = (Date.now() - previousUpdate) / 3_600_000;
             if (ageHours <= 72) {
                 const fb = {};
                 for (const day of ['monday', 'tuesday', 'wednesday', 'thursday', 'friday']) {
@@ -49,13 +66,15 @@ async function runScrapers() {
                     if (d.length) fb[day] = d;
                 }
                 if (Object.keys(fb).length) {
-                    console.error(`${bistroName}: Fallback auf Daten vom ${new Date(oldMenusData.updatedAt).toLocaleDateString('de-DE')}`);
+                    console.error(`${bistroName}: Fallback auf Daten vom ${new Date(previousUpdate).toLocaleDateString('de-DE')}`);
+                    bistroMeta[bistroName] = { updatedAt: new Date(previousUpdate).toISOString() };
                     return fb;
                 }
             }
         }
 
         console.log(`${bistroName}: Keine aktuellen Daten verfügbar`);
+        bistroMeta[bistroName] = { updatedAt: nowIso };
         const ph = {};
         for (const day of ['monday', 'tuesday', 'wednesday', 'thursday', 'friday']) {
             ph[day] = [{ name: 'Keine Daten vorhanden', price: '', description: '', type: 'meat' }];
@@ -74,7 +93,7 @@ async function runScrapers() {
         const scrapeResults = await Promise.allSettled([
             scrapeBioCity(browser),
             scrapeFraunhofer(browser),
-            scrapeTafelwerk(browser),
+            scrapeTafelwerk(),
             scrapeNationalbibliothek(browser),
             scrapePorta(browser)
         ]);
@@ -139,6 +158,8 @@ async function runScrapers() {
         Object.keys(results.days).forEach(day => {
             results.days[day].sort((a, b) => a.bistro.localeCompare(b.bistro));
         });
+
+        results.bistros = bistroMeta;
 
         // Save to public/data/menus.json
         const outputPath = path.join(__dirname, '..', 'public', 'data', 'menus.json');
