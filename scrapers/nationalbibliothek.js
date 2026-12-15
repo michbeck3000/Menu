@@ -1,31 +1,31 @@
-const URL = 'https://www.dnb.de/DE/Benutzung/Leipzig/leipzig_node.html';
+const PAGE_URL = 'https://www.dnb.de/DE/Benutzung/Leipzig/leipzig_node.html';
 
-export async function scrapeNationalbibliothek(browser) {
-    let page;
+export async function scrapeNationalbibliothek() {
     try {
-        page = await browser.newPage();
-        await page.setUserAgent('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');
-
-        await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 30000 });
-        await new Promise(r => setTimeout(r, 2000));
-
-        const pdfUrl = await page.evaluate(() => {
-            const links = Array.from(document.querySelectorAll('a[href]'));
-            const pdfLink = links.find(a =>
-                a.href && a.href.toLowerCase().includes('speiseplan') && a.href.toLowerCase().includes('.pdf')
-            );
-            return pdfLink ? pdfLink.href : null;
+        // Die DNB-Seite blockt Headless Chrome mit HTTP 403. Ein normaler
+        // HTTP-Abruf mit einfachem User-Agent funktioniert dagegen zuverlässig.
+        const response = await fetch(PAGE_URL, {
+            headers: { 'User-Agent': 'Mozilla/5.0' },
+            redirect: 'follow'
         });
 
-        if (!pdfUrl) {
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+
+        const html = await response.text();
+        const match = html.match(/href=["']([^"']*speiseplan[^"']*\.pdf[^"']*)["']/i);
+
+        if (!match) {
             console.warn('Nationalbibliothek: No PDF link found');
             return {};
         }
 
+        const pdfUrl = new URL(match[1].replace(/&amp;/g, '&'), PAGE_URL).href;
         console.log('Nationalbibliothek: Found PDF URL:', pdfUrl);
 
         const { execSync } = await import('child_process');
-        
+
         const pythonCandidates = [
             'python3',
             'python',
@@ -76,7 +76,5 @@ export async function scrapeNationalbibliothek(browser) {
     } catch (error) {
         console.warn('Nationalbibliothek scraper error:', error.message);
         return {};
-    } finally {
-        if (page) await page.close();
     }
 }

@@ -94,7 +94,7 @@ async function runScrapers() {
             scrapeBioCity(browser),
             scrapeFraunhofer(browser),
             scrapeTafelwerk(),
-            scrapeNationalbibliothek(browser),
+            scrapeNationalbibliothek(),
             scrapePorta(browser)
         ]);
 
