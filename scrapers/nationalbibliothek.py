@@ -28,7 +28,7 @@ DAY_MAP = {
 SURCHARGE = 1.50
 
 MEAT_INDICATORS = [
-    'hähnchen', 'schwein', 'rind', 'kasseler', 'krustenbraten',
+    'hähnchen', 'hühnchen', 'huhn', 'geflügel', 'schwein', 'rind', 'kasseler', 'krustenbraten',
     'fisch', 'wurst', 'gulasch', 'geschnetzeltes', 'chicken',
     'schnitzel', 'ragout', 'spareribs', 'hackfleisch', 'rinder',
     'rinders', 'gyros', 'würstchen', 'steak', 'boulette', 'fleisch', 'hack'
@@ -163,8 +163,13 @@ def parse_pdf(pdf_bytes):
                     continue
                 if text.lower().strip() in day_order:
                     continue
-                if 'aufschlag' in text.lower() or 'außerhaus' in text.lower():
-                    continue
+                # Nach dem Aufschlag-Hinweis ("1,50 € Aufschlag für Außerhaus-Gäste")
+                # folgen keine Gerichte mehr. Ohne Abbruch würde z. B. das allein
+                # stehende Wort "Gäste" an das letzte Freitagsgericht gehängt.
+                lower = text.lower()
+                if ('aufschlag' in lower or 'außerhaus' in lower or 'ausserhaus' in lower
+                        or 'außer haus' in lower or 'ausser haus' in lower):
+                    break
                 if re.match(r'^[\d,\s.\-/]+$', text):
                     continue
 
