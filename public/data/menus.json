@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:47:05.708Z",
+  "updatedAt": "2026-12-15T07:56:14.936Z",
   "days": {
     "monday": [
       {
@@ -38,18 +38,18 @@
         "type": "vegan"
       },
       {
-        "name": "Reisnudelpfanne Olive und Feta mit Krautsalat und Dip",
+        "name": "Blumenkohl-Nudelauflauf",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Wiener Würstchen mit Kartoffelsalat",
+        "name": "Knacker mit Grünkohl und Kartoffeln",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "meat"
+        "type": "vegetarian"
       },
       {
         "name": "CHICKEN NUGGETS MIT POMMES FRITES",
@@ -133,18 +133,18 @@
         "type": "vegetarian"
       },
       {
-        "name": "Ofenkartoffel mit Kräuterquark und Tomatensalat",
+        "name": "Gurkensalat mit Kartoffeln und Rührei",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Hähnchengeschnetzeltes mit Pilzen und Spätzle",
+        "name": "Gefüllte Paprikaschote mit Kartoffeln",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "meat"
+        "type": "vegetarian"
       },
       {
         "name": "KÄSESPÄTZLE MIT RÖSTZWIEBELN",
@@ -228,14 +228,14 @@
         "type": "meat"
       },
       {
-        "name": "Tortelinisalat mit Brokkoli-Käsenuggets",
+        "name": "Gemüselasagne",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Hackbällchen mit Tomatensoße und Nudelsalat",
+        "name": "Kasseler mit Sauerkraut und Kartoffelragout",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
@@ -323,14 +323,14 @@
         "type": "vegetarian"
       },
       {
-        "name": "Überbackene Semmelknödel mit Mischgemüse",
+        "name": "Hefeklöße mit Vanille-Mohnsoße",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
-        "name": "Backfisch mit Remoulade und Gemüsereis",
+        "name": "Schnitzel mit Gemüse und Kartoffeln",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
@@ -411,18 +411,18 @@
         "type": "meat"
       },
       {
-        "name": "Tomaten-Spinatlasagne",
+        "name": "Chinakohlpfanne mit Gemüse",
         "price": "7,50 €",
         "description": "",
         "bistro": "Nationalbibliothek",
         "type": "vegetarian"
       },
       {
-        "name": "Hähnchenkeulen mit Rotkraut und Kartoffeln",
+        "name": "Chinakohlpfanne mit Hühnchen und Gemüse Gäste",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "meat"
+        "type": "vegetarian"
       },
       {
         "name": "SEELACHSFILET MIT KARTOFFEL-GURKENSALAT",
@@ -468,16 +468,16 @@
       "updatedAt": "2026-12-14T15:47:18.648Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-14T15:47:18.648Z"
+      "updatedAt": "2026-12-15T07:56:45.785Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-14T15:47:18.648Z"
+      "updatedAt": "2026-12-15T07:56:45.786Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-13T21:26:29.994Z"
+      "updatedAt": "2026-12-15T07:56:45.786Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-14T15:47:18.660Z"
+      "updatedAt": "2026-12-15T07:56:45.786Z"
     }
   }
 }
