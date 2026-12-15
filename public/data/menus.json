@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:58:44.125Z",
+  "updatedAt": "2026-12-15T08:09:40.416Z",
   "days": {
     "monday": [
       {
@@ -418,11 +418,11 @@
         "type": "vegetarian"
       },
       {
-        "name": "Chinakohlpfanne mit Hühnchen und Gemüse Gäste",
+        "name": "Chinakohlpfanne mit Hühnchen und Gemüse",
         "price": "8,00 €",
         "description": "",
         "bistro": "Nationalbibliothek",
-        "type": "vegetarian"
+        "type": "meat"
       },
       {
         "name": "SEELACHSFILET MIT KARTOFFEL-GURKENSALAT",
@@ -468,16 +468,16 @@
       "updatedAt": "2026-12-15T07:58:58.065Z"
     },
     "Fraunhofer": {
-      "updatedAt": "2026-12-15T07:58:58.065Z"
+      "updatedAt": "2026-12-15T08:10:11.267Z"
     },
     "Tafelwerk": {
-      "updatedAt": "2026-12-15T07:58:58.065Z"
+      "updatedAt": "2026-12-15T08:10:11.267Z"
     },
     "Nationalbibliothek": {
-      "updatedAt": "2026-12-15T07:58:58.065Z"
+      "updatedAt": "2026-12-15T08:10:11.267Z"
     },
     "Porta": {
-      "updatedAt": "2026-12-15T07:58:58.065Z"
+      "updatedAt": "2026-12-15T08:10:11.267Z"
     }
   }
 }
